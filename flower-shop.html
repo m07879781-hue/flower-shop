@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>بتلة | محل ورد وبوكيهات</title>
+<meta name="claude:search" content="موقع محل ورد عربي باسم بتلة. يعرض بوكيهات وورد طبيعي حسب المناسبة، مع سلة طلبات وإرسال الطلب على واتساب. تصميم أنيق بألوان البنفسج والوردي والأخضر. شبيه بمواقع محلات الورد وتوصيل الهدايا.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Cairo:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#fbf6f9;--surface:#fff;--ink:#2a1a2e;--muted:#6d5a72;--peony:#c92a66;--leaf:#2f5d50;--sun:#f2c14e;--line:#ecdfe7;--hero:#2a1a2e;--hero-ink:#fbf6f9;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#190f1c;--surface:#25172a;--ink:#f6ecf2;--muted:#b9a5bf;--peony:#ef5f93;--leaf:#7fbfa9;--line:#3a2740;--hero:#120a14;--hero-ink:#f6ecf2}}
+:root[data-theme="dark"]{--bg:#190f1c;--surface:#25172a;--ink:#f6ecf2;--muted:#b9a5bf;--peony:#ef5f93;--leaf:#7fbfa9;--line:#3a2740;--hero:#120a14;--hero-ink:#f6ecf2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Cairo",Tahoma,Arial,sans-serif;line-height:1.8;font-size:17px}
+h1,h2,h3{font-family:"Aref Ruqaa","Cairo",serif;line-height:1.3;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{font-family:"Aref Ruqaa",serif;font-size:30px;color:var(--peony);text-decoration:none}
+nav{display:flex;gap:22px}
+nav a{text-decoration:none;font-weight:600;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.cartbtn{border:0;background:var(--ink);color:var(--bg);font:inherit;font-weight:700;padding:6px 16px;border-radius:99px;cursor:pointer}
+.hero{background:var(--hero);color:var(--hero-ink);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:center;min-height:540px;padding-top:40px;padding-bottom:40px}
+.hero h1{font-size:clamp(44px,7vw,84px)}
+.hero p{max-width:34ch;color:#d9c7df;margin:18px 0 28px;font-size:19px}
+.btn{display:inline-block;background:var(--peony);color:#fff;text-decoration:none;font-weight:700;padding:12px 28px;border-radius:10px;border:0;font-family:inherit;font-size:17px;cursor:pointer}
+.btn.alt{background:transparent;color:inherit;border:2px solid currentColor;margin-inline-start:10px}
+.bloom{width:100%;max-width:440px;justify-self:center;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.bloom{animation:none}}
+section{padding:72px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.head h2{font-size:clamp(30px,4vw,44px)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font:inherit;font-weight:600;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:4px 16px;border-radius:99px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--leaf);color:#fff;border-color:var(--leaf)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card .art{aspect-ratio:1/1;display:grid;place-items:center}
+.card .art svg{width:70%}
+.card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card h3{font-size:24px}
+.card p{margin:0;color:var(--muted);font-size:15px;line-height:1.6;flex:1}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+.price{font-weight:700;font-size:18px}
+.add{border:2px solid var(--peony);background:transparent;color:var(--peony);font:inherit;font-weight:700;border-radius:8px;padding:2px 14px;cursor:pointer}
+.add:hover{background:var(--peony);color:#fff}
+.occ{background:var(--surface);border-block:1px solid var(--line)}
+.occ ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+.occ h3{font-size:26px;color:var(--leaf);margin-bottom:4px}
+.occ p{margin:0;color:var(--muted)}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.info h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
+.info dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 20px}
+.info dt{font-weight:700;color:var(--leaf)}
+.info dd{margin:0}
+footer{background:var(--hero);color:var(--hero-ink);padding:28px 0;text-align:center;font-size:15px}
+dialog{border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--ink);width:min(440px,92vw);padding:22px;font-family:inherit}
+dialog::backdrop{background:rgba(20,8,24,.6)}
+.line{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.line button{border:0;background:none;color:var(--peony);font:inherit;cursor:pointer;font-weight:700}
+.total{display:flex;justify-content:space-between;font-weight:700;font-size:19px;margin:14px 0}
+.empty{color:var(--muted)}
+.actions{display:flex;gap:10px;justify-content:flex-end}
+@media (max-width:760px){nav{display:none}.hero .wrap,.info{grid-template-columns:1fr}.hero .wrap{min-height:0;text-align:right}.bloom{max-width:260px;order:-1}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="#top">بتلة</a>
+  <nav aria-label="الأقسام"><a href="#shop">البوكيهات</a><a href="#occasions">المناسبات</a><a href="#visit">الطلب والتوصيل</a></nav>
+  <button class="cartbtn" id="open" aria-haspopup="dialog">السلة (<span id="count">0</span>)</button>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div>
+    <h1>ورد طازج، يوصل لحد باب البيت</h1>
+    <p>بوكيهات بنجهزها بإيدينا كل صبح من ورد المزرعة، لأي مناسبة وأي ميزانية.</p>
+    <a class="btn" href="#shop">اختار بوكيه</a><a class="btn alt" href="#visit">اطلب على واتساب</a>
+  </div>
+  <svg class="bloom" id="heroBloom" viewBox="0 0 100 100" role="img" aria-label="رسم زهرة"></svg>
+</div></div>
+
+<section id="shop"><div class="wrap">
+  <div class="head"><h2>بوكيهات اليوم</h2><div class="chips" id="chips" role="group" aria-label="تصفية حسب المناسبة"></div></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="occ" id="occasions"><div class="wrap">
+  <div class="head"><h2>لكل مناسبة وردها</h2></div>
+  <ul>
+    <li><h3>أفراح وخطوبة</h3><p>كوش، بوكيهات عروسة، وتنسيق سيارة العروسين.</p></li>
+    <li><h3>أعياد ميلاد</h3><p>ألوان مبهجة وكارت بالكلمة اللي تحب تقولها.</p></li>
+    <li><h3>تهنئة وتخرج</h3><p>بوكيهات أنيقة بتتسلم في اليد أو بتوصل لحد المكان.</p></li>
+    <li><h3>زيارة مريض</h3><p>ورد هادي ومريح من غير روائح قوية.</p></li>
+  </ul>
+</div></section>
+
+<section id="visit"><div class="wrap info">
+  <div>
+    <h2>اطلب النهاردة، يوصل النهاردة</h2>
+    <p>ضيف البوكيهات للسلة وابعت الطلب على واتساب، وهنأكد معاك الميعاد والعنوان. الطلبات اللي قبل الساعة 4 العصر بتوصل في نفس اليوم.</p>
+  </div>
+  <dl>
+    <dt>المواعيد</dt><dd>كل يوم من 9 صباحًا لـ 10 مساءً</dd>
+    <dt>التوصيل</dt><dd>داخل المدينة من 40 جنيه</dd>
+    <dt>العنوان</dt><dd>شارع الجمهورية، المدينة</dd>
+    <dt>الموبايل</dt><dd dir="ltr" style="text-align:right">0100 000 0000</dd>
+  </dl>
+</div></section>
+</main>
+
+<footer>© 2026 بتلة لتنسيق الورد. كل الحقوق محفوظة.</footer>
+
+<dialog id="cart" aria-labelledby="ct">
+  <h3 id="ct" style="font-size:28px;margin-bottom:8px">سلة الطلبات</h3>
+  <div id="lines"></div>
+  <div class="total"><span>الإجمالي</span><span id="total">0 جنيه</span></div>
+  <div class="actions"><button class="btn alt" style="margin:0" id="close">كمّل تسوق</button><a class="btn" id="send" href="#" target="_blank" rel="noopener">ابعت الطلب على واتساب</a></div>
+</dialog>
+
+<script>
+var PHONE="201000000000";
+var P=[
+{n:"بوكيه الفجر",t:"ورد جوري",d:"12 وردة جوري وردي مع ورق أخضر وتغليف ناعم.",p:450,c:["#e8588b","#fff"],k:12,o:"أعياد ميلاد"},
+{n:"عروس الربيع",t:"أفراح",d:"بوكيه عروسة من الجوري الأبيض والفريزيا.",p:1200,c:["#f7f3f0","#f2c14e"],k:10,o:"أفراح"},
+{n:"شمس الصباح",t:"عباد شمس",d:"7 زهور عباد شمس بتفتح المزاج في أي مكان.",p:380,c:["#f2b630","#5a3a1a"],k:14,o:"تهنئة"},
+{n:"هدوء",t:"زيارة مريض",d:"ورد أبيض وأزرق فاتح، من غير رائحة قوية.",p:320,c:["#b9d3ee","#fff"],k:9,o:"زيارة مريض"},
+{n:"دفا البنفسج",t:"لافندر",d:"لافندر وتوليب بنفسجي في إناء زجاج صغير.",p:520,c:["#8a5cc7","#f2c14e"],k:8,o:"أعياد ميلاد"},
+{n:"مبروك التخرج",t:"تخرج",d:"بوكيه كبير ملون مع كارت تهنئة مكتوب لك.",p:690,c:["#ef7a3d","#f2c14e"],k:16,o:"تهنئة"}
+];
+function bloom(c,k){var s="";for(var i=0;i<k;i++){s+='<ellipse cx="50" cy="27" rx="'+(k>12?7:10)+'" ry="21" fill="'+c[0]+'" opacity=".92" transform="rotate('+(i*360/k)+' 50 50)"/>'}
+return s+'<circle cx="50" cy="50" r="9" fill="'+c[1]+'"/>'}
+document.getElementById("heroBloom").innerHTML=bloom(["#e8588b","#f2c14e"],10);
+var cats=["الكل","أفراح","أعياد ميلاد","تهنئة","زيارة مريض"],cur="الكل",cart={};
+var bgs=["#f7e4ec","#efe9f6","#e6f0ea","#fbf0d6"];
+function renderChips(){var h="";cats.forEach(function(c){h+='<button class="chip" aria-pressed="'+(c===cur)+'" data-c="'+c+'">'+c+'</button>'});document.getElementById("chips").innerHTML=h}
+function renderGrid(){var h="";P.forEach(function(x,i){if(cur!=="الكل"&&x.o!==cur)return;
+h+='<article class="card"><div class="art" style="background:'+bgs[i%4]+'"><svg viewBox="0 0 100 100" aria-hidden="true">'+bloom(x.c,x.k)+'</svg></div><div class="body"><h3>'+x.n+'</h3><p>'+x.d+'</p><div class="row"><span class="price">'+x.p+' جنيه</span><button class="add" data-i="'+i+'">أضف للسلة</button></div></div></article>'});
+document.getElementById("grid").innerHTML=h}
+function renderCart(){var n=0,t=0,h="",msg="السلام عليكم، عايز أطلب:\n";
+Object.keys(cart).forEach(function(i){var q=cart[i],x=P[i];n+=q;t+=q*x.p;h+='<div class="line"><span>'+x.n+' × '+q+'</span><span>'+(q*x.p)+' جنيه <button data-r="'+i+'" aria-label="حذف '+x.n+'">حذف</button></span></div>';msg+="- "+x.n+" × "+q+"\n"});
+document.getElementById("count").textContent=n;
+document.getElementById("lines").innerHTML=h||'<p class="empty">السلة فاضية. اختار بوكيه وضيفه هنا.</p>';
+document.getElementById("total").textContent=t+" جنيه";
+msg+="الإجمالي: "+t+" جنيه";
+var a=document.getElementById("send");a.href=n?"https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg):"#shop";a.style.opacity=n?1:.5}
+document.addEventListener("click",function(e){var t=e.target;
+if(t.dataset.c){cur=t.dataset.c;renderChips();renderGrid()}
+if(t.dataset.i){cart[t.dataset.i]=(cart[t.dataset.i]||0)+1;renderCart();t.textContent="تمت الإضافة";setTimeout(function(){t.textContent="أضف للسلة"},900)}
+if(t.dataset.r){delete cart[t.dataset.r];renderCart()}
+if(t.id==="open")document.getElementById("cart").showModal();
+if(t.id==="close")document.getElementById("cart").close();
+if(t.id==="send"&&!Object.keys(cart).length){e.preventDefault();document.getElementById("cart").close()}});
+renderChips();renderGrid();renderCart();
+</script>
+</body>
+</html>
